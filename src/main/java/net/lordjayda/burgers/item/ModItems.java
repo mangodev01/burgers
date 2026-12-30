@@ -57,12 +57,12 @@ public class ModItems {
 
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
-        return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, name),
-                function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, name)))));
+        return Registry.register(BuiltInRegistries.ITEM, Burgers.res(name),
+                function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Burgers.res(name)))));
     }
 
     public static void registerModItems () {
-        Burgers.LOGGER.info("Registering Mod Items for" + Burgers.MOD_ID);
+        Burgers.LOGGER.info("Registering Mod Items for" + Burgers.MODID);
 
     }
 }

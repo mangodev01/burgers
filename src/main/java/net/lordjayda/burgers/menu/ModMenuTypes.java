@@ -11,11 +11,11 @@ import net.minecraft.world.inventory.MenuType;
 
 public class ModMenuTypes {
     public static final MenuType<AssemblerMenu> ASSEMBLER_MENU =
-            Registry.register(BuiltInRegistries.MENU, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, "assembler_menu"),
+            Registry.register(BuiltInRegistries.MENU, Burgers.res("assembler_menu"),
                     new ExtendedMenuType<>(AssemblerMenu::new, BlockPos.STREAM_CODEC));
 
 
     public static void registerModMenuTypes() {
-        Burgers.LOGGER.info("Registering ModMenuTypes for " + Burgers.MOD_ID);
+        Burgers.LOGGER.info("Registering ModMenuTypes for " + Burgers.MODID);
     }
 }

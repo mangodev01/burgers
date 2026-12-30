@@ -16,7 +16,7 @@ public class ModTags {
         public static final TagKey<Item> SAUCES = createTag("assembler/sauces");
 
         private static TagKey<Item> createTag(String name) {
-            return TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, name));
+            return TagKey.create(Registries.ITEM, Burgers.res(name));
         }
     }
 
@@ -27,7 +27,7 @@ public class ModTags {
         private static TagKey<VillagerTrade> createTag(String id) {
             return TagKey.create(
                     Registries.VILLAGER_TRADE,
-                    Identifier.fromNamespaceAndPath(Burgers.MOD_ID, id)
+                    Burgers.res(id)
             );
         }
     }

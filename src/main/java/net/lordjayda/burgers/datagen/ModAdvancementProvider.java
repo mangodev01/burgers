@@ -41,7 +41,7 @@ public class ModAdvancementProvider extends FabricAdvancementProvider {
                     AdvancementType.TASK, true, true, false
             )
                     .addCriterion("has_cutting_board", InventoryChangeTrigger.TriggerInstance.hasItems(ItemPredicate.Builder.item().of((HolderGetter<Item>) items, ModBlocks.CUTTING_BOARD)))
-                   .save(output, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, "burgers/root"));
+                   .save(output, Burgers.res("burgers/root"));
 
             AdvancementHolder plantSeed = Advancement.Builder.advancement()
                     .parent(root)
@@ -57,7 +57,7 @@ public class ModAdvancementProvider extends FabricAdvancementProvider {
                     .requirements(AdvancementRequirements.Strategy.OR)
                     .addCriterion("LETTUCE", ItemUsedOnLocationTrigger.TriggerInstance.placedBlock((LootItemCondition.Builder) ModBlocks.lettuce_headcrop))
                     .addCriterion("lettuce", ItemUsedOnLocationTrigger.TriggerInstance.placedBlock((LootItemCondition.Builder) ModBlocks.tomatocrop))
-                    .save(output, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, ":burgers/plant_custom"));
+                    .save(output, Burgers.res("burgers/plant_custom"));
 
             AdvancementHolder harvestcutsomplant = Advancement.Builder.advancement()
                     .parent(plantSeed)
@@ -72,7 +72,7 @@ public class ModAdvancementProvider extends FabricAdvancementProvider {
                     )
                     .requirements(AdvancementRequirements.Strategy.OR)
                     .addCriterion("LETTUCE", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PATTY))
-                    .save(output, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, ":burgers/harvestcutsomplant"));
+                    .save(output, Burgers.res("burgers/harvestcutsomplant"));
 
 
 
@@ -89,7 +89,7 @@ public class ModAdvancementProvider extends FabricAdvancementProvider {
                     )
                     .requirements(AdvancementRequirements.Strategy.OR)
                     .addCriterion("LETTUCE", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.RAW_PATTY))
-                    .save(output, Identifier.fromNamespaceAndPath(Burgers.MOD_ID , ":burgers/cutmeat"));
+                    .save(output, Burgers.res("burgers/cutmeat"));
 
             AdvancementHolder cookmeat = Advancement.Builder.advancement()
                     .parent(cutmeat)
@@ -104,7 +104,7 @@ public class ModAdvancementProvider extends FabricAdvancementProvider {
                     )
                     .requirements(AdvancementRequirements.Strategy.OR)
                     .addCriterion("LETTUCE", InventoryChangeTrigger.TriggerInstance.hasItems(ModItems.PATTY))
-                    .save(output, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, ":burgers/cookmeat"));
+                    .save(output, Burgers.res("burgers/cookmeat"));
 
         }
 }

@@ -23,7 +23,7 @@ public class ModTradeSets {
     }
 
     private static ResourceKey<TradeSet> create(final String id) {
-        return ResourceKey.create(Registries.TRADE_SET, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, id));
+        return ResourceKey.create(Registries.TRADE_SET, Burgers.res(id));
     }
 
     public static Holder.Reference<TradeSet> register(final BootstrapContext<TradeSet> context,

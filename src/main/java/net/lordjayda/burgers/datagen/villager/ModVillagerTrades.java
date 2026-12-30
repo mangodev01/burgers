@@ -25,6 +25,6 @@ public class ModVillagerTrades {
 
 
     private static ResourceKey<VillagerTrade> createKey(String name) {
-        return ResourceKey.create(Registries.VILLAGER_TRADE, Identifier.fromNamespaceAndPath(Burgers.MOD_ID, name));
+        return ResourceKey.create(Registries.VILLAGER_TRADE, Burgers.res(name));
     }
 }

@@ -158,7 +158,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
             }
             @Override
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/bun_bottom");
+                return Burgers.res("container/slot/bun_bottom");
             }
             @Override
             public void setChanged() {
@@ -178,7 +178,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.TOP_BUN);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/bun_top");
+                return Burgers.res("container/slot/bun_top");
             }
             @Override
             public void setChanged() {
@@ -198,7 +198,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
             return stack.is(ModTags.Items.ASSEMBLER_INGREDIENTS);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/ingredient");
+                return Burgers.res("container/slot/ingredient");
             }
             @Override
             public void setChanged() {
@@ -218,7 +218,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.ASSEMBLER_INGREDIENTS);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/ingredient");
+                return Burgers.res("container/slot/ingredient");
             }
             @Override
             public void setChanged() {
@@ -238,7 +238,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.ASSEMBLER_INGREDIENTS);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/ingredient");
+                return Burgers.res("container/slot/ingredient");
             }
             @Override
             public void setChanged() {
@@ -258,7 +258,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.ASSEMBLER_INGREDIENTS);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/ingredient");
+                return Burgers.res("container/slot/ingredient");
             }
             @Override
             public void setChanged() {
@@ -278,7 +278,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.ASSEMBLER_INGREDIENTS);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/ingredient");
+                return Burgers.res("container/slot/ingredient");
             }
             @Override
             public void setChanged() {
@@ -298,7 +298,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.SAUCES);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/sauce");
+                return Burgers.res("container/slot/sauce");
             }
             @Override
             public void setChanged() {
@@ -318,7 +318,7 @@ public class AssemblerMenu extends AbstractContainerMenu {
                 return stack.is(ModTags.Items.SAUCES);
             }
             public Identifier getNoItemIcon() {
-                return Identifier.fromNamespaceAndPath(Burgers.MOD_ID,"container/slot/sauce");
+                return Burgers.res("container/slot/sauce");
             }
             @Override
             public void setChanged() {

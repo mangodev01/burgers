@@ -13,7 +13,7 @@ import net.minecraft.world.item.ItemStack;
 
 public class ModCreativeModeTabs {
     public static final CreativeModeTab burger_tab = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
-            Identifier.fromNamespaceAndPath(Burgers.MOD_ID, "burgers"),
+            Burgers.res("burgers"),
             FabricCreativeModeTab.builder().icon(()-> new ItemStack(ModItems.BURGER))
                             .title(Component.translatable("creativemodetab.burgers.burgers"))
                             .displayItems((parameters, output) ->{
@@ -37,6 +37,6 @@ public class ModCreativeModeTabs {
                             }).build());
 //hier neuen output für etwas im creative tab
     public static void registerModCreativeModeTabs(){
-        Burgers.LOGGER.info("Tabs registriert für" + Burgers.MOD_ID);
+        Burgers.LOGGER.info("Tabs registriert für" + Burgers.MODID);
     }
 }
